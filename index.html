@@ -68,7 +68,8 @@ summary{cursor:pointer;font-weight:600;font-size:clamp(18px,1.2vw + 10px,21px);m
 .g2{display:grid;gap:14px;grid-template-columns:1fr;margin-top:10px}
 @media(min-width:760px){.g2{grid-template-columns:1fr 1fr}}
 .g2 figure{margin:0}.g2 img{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
-.rr img{max-height:520px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}.rr figcaption{text-align:center}.angs{align-items:start}
+.rr img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:#EFE7D6;border-radius:12px;display:block}.rr figcaption{text-align:center}
+.angs{align-items:stretch}.angs>.ang{height:100%}.angs.one{grid-template-columns:1fr!important}
 .g2 figcaption{font-size:16px;color:#4A453D;margin-top:6px}
 footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 </style></head><body><main>
@@ -101,23 +102,24 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <section class="k-sec"><p class="eyebrow">Your block</p>
 <h2 class="k-h2">Today, and <em>with your building on it.</em></h2>
 <p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
-<div class="angs">
+<div class="angs one">
 <article class="ang" data-ang><h3><span class="n">1</span>From the beach side</h3>
 <div class="view" style="aspect-ratio:16/9" tabindex="0" role="button" aria-label="Press and hold to compare">
 <img class="on" data-k="e" src="img/block-today.jpg" alt="The empty block today, from the beach side, a real drone photo">
-<img data-k="o" src="img/block-with-building.jpg" alt="The same view with your beach render building placed on the block, with the sand path to the beach" loading="lazy">
+<img data-k="a" src="img/block-roofA.jpg" alt="Roof A: your building placed on the block with the roof open to the sky like your render" loading="lazy">
+<img data-k="b" src="img/block-roofB.jpg" alt="Roof B: your building placed on the block with slats and solar panels like the architect drawings" loading="lazy">
 <span class="lab">The block today</span><span class="hold">Hold to compare</span></div>
-<div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">The block today</button><button class="tab" data-k="o" aria-pressed="false">With your building</button></div>
-<p class="say">Real drone photo, same houses beside it. The building follows <b>your beach render</b> and the sand path runs from its gate down to the beach.</p></article>
+<div class="tabs" style="--n:3"><button class="tab" data-k="e" aria-pressed="true">Today</button><button class="tab" data-k="a" aria-pressed="false">Roof A</button><button class="tab" data-k="b" aria-pressed="false">Roof B</button></div>
+<p class="say">Real drone photo, same houses beside it, sand path from the building's gate to the beach. <b>Roof A</b>: open frames like your render. <b>Roof B</b>: slats and solar panels like the architect drawings.</p></article>
 <article class="ang" data-ang><h3><span class="n">2</span>From the street</h3>
-<div class="view" style="aspect-ratio:1573/1500" tabindex="0" role="button" aria-label="Press and hold to compare">
+<div class="view" style="aspect-ratio:16/9" tabindex="0" role="button" aria-label="Press and hold to compare">
 <img class="on" data-k="e" src="img/street-empty.jpg" alt="Your street render with the building taken out, the empty block" loading="lazy">
 <img data-k="o" src="img/street-render.jpg" alt="Your street render" loading="lazy">
 <span class="lab">Empty block (our edit)</span><span class="hold">Hold to compare</span></div>
 <div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">Empty block (our edit)</button><button class="tab" data-k="o" aria-pressed="false">Your street render</button></div>
-<p class="say">This is <b>your street render</b> with the building taken out (our edit), so you can see the same view empty.</p></article>
+<p class="say">Your street render with the building taken out (our edit), so you can see the same view empty.</p></article>
 </div>
-<p class="hint" style="margin-top:18px">Your original renders, tap to see big:</p>
+<p class="hint" style="margin-top:22px">Your original renders, tap to see big:</p>
 <div class="g2 rr">
 <figure><a href="img/r-beach.jpg" target="_blank" rel="noopener"><img src="img/r-beach.jpg" alt="Your beach render" loading="lazy"></a><figcaption>Your beach render</figcaption></figure>
 <figure><a href="img/r-street.jpg" target="_blank" rel="noopener"><img src="img/r-street.jpg" alt="Your street render" loading="lazy"></a><figcaption>Your street render</figcaption></figure>
@@ -189,7 +191,7 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <figure><a href="img/clash1-roofplan.jpg" target="_blank" rel="noopener"><img src="img/clash1-roofplan.jpg" alt="Roof plan, sheet 108" loading="lazy"></a><figcaption>Roof plan (sheet 108). It writes "OPEN" on both frames</figcaption></figure>
 <figure><a href="img/d-roofterrace-107.jpg" target="_blank" rel="noopener"><img src="img/d-roofterrace-107.jpg" alt="Roof terrace plan, sheet 107" loading="lazy"></a><figcaption>Roof terrace plan (sheet 107)</figcaption></figure>
 </div></details>
-<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="v6/">Previous version of this page</a>. <a href="v3/">Earlier version of this page</a></p></section>
+<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. </p></section>
 <footer>Aurian Haus · 111 Hedges Avenue · for checking, not finished</footer></main>
 <script>
 document.querySelectorAll('[data-ang]').forEach(function(a){
@@ -197,7 +199,7 @@ document.querySelectorAll('[data-ang]').forEach(function(a){
   var names={};tabs.forEach(function(t){names[t.dataset.k]=t.textContent});var cur=imgs[0].dataset.k;
   function show(k){imgs.forEach(function(i){i.classList.toggle('on',i.dataset.k===k)});lab.textContent=names[k];
     var im=v.querySelector('img[data-k="'+k+'"]');if(im&&im.loading==='lazy'){im.loading='eager'}}
-  function other(){return cur==='o'?imgs[0].dataset.k:'o'}
+  var hasO=!!v.querySelector('img[data-k="o"]');function other(){if(hasO){return cur==='o'?imgs[0].dataset.k:'o'}return cur===imgs[0].dataset.k?imgs[1].dataset.k:imgs[0].dataset.k}
   tabs.forEach(function(t){t.addEventListener('click',function(){cur=t.dataset.k;tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});show(cur)})});
   imgs.forEach(function(i){if(i.loading==='lazy'){i.loading='eager'}});
   var down=function(){show(other())},up=function(){show(cur)};
