@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-AU" data-brand="aurian" data-k-audience="client" data-skin="off">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F1E9DA"><meta name="color-scheme" content="only light">
+<meta name="aurian-kit" content="v1"><meta name="robots" content="noindex,nofollow">
+<title>111 Hedges Avenue: one question about the roof</title>
+<link rel="stylesheet" href="../kit.css"><link rel="stylesheet" href="../aurian-kit.css?v=1">
+<style>
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F1E9DA;color:#1A1A1A;font-family:"Inter Tight",system-ui,sans-serif;font-size:clamp(17px,1.1vw + 12px,19px);line-height:1.5}
+main{max-width:1100px!important;width:100%!important;box-sizing:border-box;margin:0 auto!important;padding:0 max(18px,env(safe-area-inset-left)) 80px max(18px,env(safe-area-inset-right))}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top img{height:44px;width:auto}.top .upd{color:#4A453D;font-size:16px}
+.k-hero{display:block!important;padding:30px 0 10px}
+.k-hero .k-h1{font-size:clamp(40px,6vw,72px);line-height:1.02;margin:10px 0 14px}
+.k-lead{color:#4A453D;font-size:clamp(18px,1.4vw + 10px,22px);max-width:720px;margin:0}
+.k-h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(32px,4vw,48px);line-height:1.05;margin:6px 0 8px}
+.k-h2 em,.k-h1 em{color:#694816;font-style:italic}
+.k-sec{margin-top:clamp(56px,7vw,84px)}
+.hint{color:#4A453D;font-size:16px;margin:0 0 14px}
+
+/* locked strip */
+.locked{display:grid;gap:12px;grid-template-columns:1fr;margin-top:26px}
+@media(min-width:760px){.locked{grid-template-columns:1fr 1fr 1fr}}
+.lk{background:#FFFAF2;border:1px solid #E5DAC2;border-radius:18px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.lk .ic{font-size:26px;line-height:1}
+.lk b{display:block;font-size:18px}.lk span{color:#4A453D;font-size:16px}
+.lk.open{border:2px solid #C9A66B;background:#FBF1DE}
+
+/* the question */
+.q{background:#1A1A1A;color:#F1E9DA;border-radius:26px;padding:clamp(20px,4vw,40px)}
+.q .eyebrow{color:#D9BB85}.q .k-h2{color:#F1E9DA}.q .k-h2 em{color:#D9BB85}
+.q .hint{color:#E6DCC8!important}
+.ab{display:grid;gap:16px;grid-template-columns:1fr;margin-top:18px}
+@media(min-width:760px){.ab{grid-template-columns:1fr 1fr}}
+.opt .lt{margin-top:auto}
+.opt{background:#FFFAF2;color:#1A1A1A;border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:12px}
+.opt img{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
+.opt .lt{display:flex;align-items:center;gap:12px}
+.opt .big{width:52px;height:52px;flex:none;border-radius:50%;background:#C9A66B;font-weight:700;font-size:24px;display:flex;align-items:center;justify-content:center}
+.opt .lt b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:28px;line-height:1.05}
+.opt .lt span{color:#4A453D;font-size:16px}
+.pick{min-height:56px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;background:#1A1A1A;color:#F1E9DA;text-decoration:none;font-weight:700;font-size:18px;padding:0 20px;text-align:center}
+.pick:focus-visible,.tab:focus-visible,.view:focus-visible{outline:3px solid #C9A66B;outline-offset:3px}
+.q .or{color:#E6DCC8!important;font-size:16px;margin-top:16px}
+.q .why{color:#D9BB85!important;font-size:16px;margin-top:10px}
+
+/* angle viewer */
+.angs{display:grid;gap:18px;grid-template-columns:1fr;margin-top:18px}
+@media(min-width:900px){.angs{grid-template-columns:1fr 1fr}}
+.ang{background:#FFFAF2;border:1px solid #E5DAC2;border-radius:22px;padding:12px;margin:0}
+.ang h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(26px,3vw,34px);margin:4px 6px 10px;display:flex;align-items:center;gap:10px}
+.ang h3 .n{width:38px;height:38px;border-radius:50%;background:#C9A66B;font-family:"Inter Tight",sans-serif;font-size:17px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.view{position:relative;border-radius:14px;overflow:hidden;background:#EFE7D6;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:pan-y;aspect-ratio:3/2}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;opacity:0;transition:opacity .25s ease}
+.view img.on{opacity:1}
+.view .lab{position:absolute;left:10px;top:10px;padding:6px 14px;border-radius:999px;background:rgba(26,26,26,.86);color:#F1E9DA;font-size:15px;font-weight:600}
+.view .hold{position:absolute;right:10px;bottom:10px;padding:6px 14px;border-radius:999px;background:rgba(255,250,242,.95);font-size:15px;font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:8px;margin-top:10px}
+.tab{min-height:52px;border-radius:999px;border:1.5px solid #C9A66B;background:#F1E9DA;color:#1A1A1A;font:inherit;font-weight:700;font-size:16px;cursor:pointer;padding:0 8px;line-height:1.15}
+.tab[aria-pressed="true"]{background:#1A1A1A;color:#F1E9DA;border-color:#1A1A1A}
+.say{margin:10px 6px 4px;color:#4A453D;font-size:16px}
+.say b{color:#1A1A1A}
+
+details{background:#FFFAF2;border:1px solid #E5DAC2;border-radius:20px;padding:14px 20px;margin-top:18px}
+summary{cursor:pointer;font-weight:600;font-size:clamp(18px,1.2vw + 10px,21px);min-height:44px;display:flex;align-items:center}
+.g2{display:grid;gap:14px;grid-template-columns:1fr;margin-top:10px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}}
+.g2 figure{margin:0}.g2 img{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
+.g2 figcaption{font-size:16px;color:#4A453D;margin-top:6px}
+footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
+</style></head><body><main>
+<header class="top"><img src="../img/logo.png" alt="Aurian Haus"><span class="upd">8 December 2026</span></header>
+
+<section class="k-hero"><p class="eyebrow">For Suzie · 111 Hedges Avenue, Mermaid Beach</p>
+<h1 class="k-h1">Thank you. <em>One question left.</em></h1>
+<p class="k-lead">We follow your renders. But your renders don't show the roof from above, and the drawings show a different roof. That is the only mix-up left.</p>
+<div class="locked">
+<div class="lk"><span class="ic">✅</span><div><b>The look</b><span>Your renders</span></div></div>
+<div class="lk"><span class="ic">✅</span><div><b>The rooms</b><span>Your new floor plans</span></div></div>
+<div class="lk open"><span class="ic">❓</span><div><b>The roof</b><span>Pick A or B below</span></div></div>
+</div></section>
+
+<section class="k-sec q" id="ask"><p class="eyebrow">The one question</p>
+<h2 class="k-h2">Which roof, <em>A or B?</em></h2>
+<p class="hint">Tap a picture to see it big.</p>
+<div class="ab">
+<div class="opt"><a href="../img/clash1-render-street.jpg" target="_blank" rel="noopener"><img src="../img/clash1-render-street.jpg" alt="Option A: open roof frames, from your street render" loading="lazy"></a>
+<div class="lt"><span class="big">A</span><div><b>Open frames</b><span>Like your render. Sky shows through.</span></div></div>
+<a class="pick" href="https://wa.me/?text=111%20Hedges%20roof%3A%20A%2C%20open%20frames%20like%20the%20render" target="_blank" rel="noopener">Pick A</a></div>
+<div class="opt"><a href="../img/clash1-drawing3d.jpg" target="_blank" rel="noopener"><img src="../img/clash1-drawing3d.jpg" alt="Option B: slats and solar panels, from the architect drawing" loading="lazy"></a>
+<div class="lt"><span class="big">B</span><div><b>Slats and solar panels</b><span>Like the architect drawings.</span></div></div>
+<a class="pick" href="https://wa.me/?text=111%20Hedges%20roof%3A%20B%2C%20slats%20and%20solar%20panels%20like%20the%20drawings" target="_blank" rel="noopener">Pick B</a></div>
+</div>
+<p class="or">The button opens WhatsApp with your answer typed. Send it to our group. Or just reply A or B there.</p>
+<p class="why">Why we ask: on 86 Hedges, things came back as wrong after sign off. Once you pick, we lock it in.</p>
+</section>
+
+<section class="k-sec"><p class="eyebrow">Your block</p>
+<h2 class="k-h2">Today, and <em>with your building on it.</em></h2>
+<p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
+<article class="ang" data-ang>
+<div class="view" style="aspect-ratio:16/9" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="e" src="../img/block-today.jpg" alt="The empty block today, from the beach side, a real drone photo">
+<img data-k="o" src="../img/block-with-building.jpg" alt="The same view with your beach render building placed on the block" loading="lazy">
+<span class="lab">The block today</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">The block today</button><button class="tab" data-k="o" aria-pressed="false">With your building</button></div>
+<p class="say">Same view, same neighbours. The building follows <b>your beach render</b>: open roof frames, glass balconies, pool.</p></article>
+</section>
+<section class="k-sec"><p class="eyebrow">See it from every side</p>
+<h2 class="k-h2">Your render, the drawing, <em>our picture.</em></h2>
+<p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
+<div class="angs">
+
+<article class="ang" data-ang><h3><span class="n">1</span>Street end</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="r" src="../img/r-street.jpg" alt="Your street render">
+<img data-k="d" src="../img/c-d202-W.jpg" alt="Architect drawing, street end" loading="lazy">
+<img data-k="o" src="../img/ours4-W1.jpg" alt="Our working picture, street end" loading="lazy">
+<span class="lab">Your render</span><span class="hold">Hold to compare</span></div>
+<div class="tabs"><button class="tab" data-k="r" aria-pressed="true">Your render</button><button class="tab" data-k="d" aria-pressed="false">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">Roof: <b>open frame</b> in your render and ours.</p></article>
+
+<article class="ang" data-ang><h3><span class="n">2</span>Beach end</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="r" src="../img/r-beach.jpg" alt="Your beach render" loading="lazy">
+<img data-k="d" src="../img/c-d202-E.jpg" alt="Architect drawing, beach end" loading="lazy">
+<img data-k="o" src="../img/ours4-E1.jpg" alt="Our working picture, beach end" loading="lazy">
+<span class="lab">Your render</span><span class="hold">Hold to compare</span></div>
+<div class="tabs"><button class="tab" data-k="r" aria-pressed="true">Your render</button><button class="tab" data-k="d" aria-pressed="false">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">Top floor: <b>open terrace</b> in your render. The drawing marks it as changed (red clouds).</p></article>
+
+<article class="ang" data-ang><h3><span class="n">3</span>From above, south-west</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="d" src="../img/c-d010-SW.jpg" alt="Architect 3D drawing, south-west view" loading="lazy">
+<img data-k="o" src="../img/ours4-SW1.jpg" alt="Our working picture from above, south-west" loading="lazy">
+<span class="lab">Drawing</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="d" aria-pressed="true">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">This is where they differ. Drawing: <b>slats and solar panels</b>. Ours: <b>open beams, no solar panels</b>.</p></article>
+
+<article class="ang" data-ang><h3><span class="n">4</span>From above, north-east</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="d" src="../img/c-d010-NE.jpg" alt="Architect 3D drawing, north-east view" loading="lazy">
+<img data-k="o" src="../img/ours4-NE1.jpg" alt="Our working picture from above, north-east" loading="lazy">
+<span class="lab">Drawing</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="d" aria-pressed="true">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">Same roof question as 3.</p></article>
+
+<article class="ang" data-ang><h3><span class="n">5</span>North side</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="d" src="../img/c-d202-N.jpg" alt="Architect drawing, north side" loading="lazy">
+<img data-k="o" src="../img/ours4-N1.jpg" alt="Our working picture, north side" loading="lazy">
+<span class="lab">Drawing</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="d" aria-pressed="true">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">No render of this side, so we used the drawing for the shape.</p></article>
+
+<article class="ang" data-ang><h3><span class="n">6</span>South side</h3>
+<div class="view" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="d" src="../img/c-d202-S.jpg" alt="Architect drawing, south side" loading="lazy">
+<img data-k="o" src="../img/ours4-S1.jpg" alt="Our working picture, south side" loading="lazy">
+<span class="lab">Drawing</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="d" aria-pressed="true">Drawing</button><button class="tab" data-k="o" aria-pressed="false">Our picture</button></div>
+<p class="say">No render of this side, so we used the drawing for the shape.</p></article>
+</div></section>
+
+<section class="k-sec"><details><summary>Everything else you sent us</summary>
+<div class="g2">
+<figure><a href="../img/fp-one.jpg" target="_blank" rel="noopener"><img src="../img/fp-one.jpg" alt="Floor plan, Residence One, ground floor" loading="lazy"></a><figcaption>New floor plan: Residence One, ground floor</figcaption></figure>
+<figure><a href="../img/fp-two.jpg" target="_blank" rel="noopener"><img src="../img/fp-two.jpg" alt="Floor plan, Residence Two, level one" loading="lazy"></a><figcaption>New floor plan: Residence Two, level one</figcaption></figure>
+<figure><a href="../img/d-colour-202.jpg" target="_blank" rel="noopener"><img src="../img/d-colour-202.jpg" alt="Colour drawings, sheet 202" loading="lazy"></a><figcaption>Colour drawings (sheet 202)</figcaption></figure>
+<figure><a href="../img/d-bw-200.jpg" target="_blank" rel="noopener"><img src="../img/d-bw-200.jpg" alt="Black and white drawings, sheet 200" loading="lazy"></a><figcaption>Black and white drawings (sheet 200)</figcaption></figure>
+<figure><a href="../img/d-3d-010.jpg" target="_blank" rel="noopener"><img src="../img/d-3d-010.jpg" alt="3D drawings, sheet 010" loading="lazy"></a><figcaption>3D drawings (sheet 010)</figcaption></figure>
+<figure><a href="../img/clash1-roofplan.jpg" target="_blank" rel="noopener"><img src="../img/clash1-roofplan.jpg" alt="Roof plan, sheet 108" loading="lazy"></a><figcaption>Roof plan (sheet 108). It writes "OPEN" on both frames</figcaption></figure>
+<figure><a href="../img/d-roofterrace-107.jpg" target="_blank" rel="noopener"><img src="../img/d-roofterrace-107.jpg" alt="Roof terrace plan, sheet 107" loading="lazy"></a><figcaption>Roof terrace plan (sheet 107)</figcaption></figure>
+</div></details>
+<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="../v5/">Previous version of this page</a>. <a href="../v3/">Earlier version of this page</a></p></section>
+<footer>Aurian Haus · 111 Hedges Avenue · for checking, not finished</footer></main>
+<script>
+document.querySelectorAll('[data-ang]').forEach(function(a){
+  var v=a.querySelector('.view'),imgs=v.querySelectorAll('img'),lab=v.querySelector('.lab'),tabs=a.querySelectorAll('.tab');
+  var names={};tabs.forEach(function(t){names[t.dataset.k]=t.textContent});var cur=imgs[0].dataset.k;
+  function show(k){imgs.forEach(function(i){i.classList.toggle('on',i.dataset.k===k)});lab.textContent=names[k];
+    var im=v.querySelector('img[data-k="'+k+'"]');if(im&&im.loading==='lazy'){im.loading='eager'}}
+  function other(){return cur==='o'?imgs[0].dataset.k:'o'}
+  tabs.forEach(function(t){t.addEventListener('click',function(){cur=t.dataset.k;tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false')});show(cur)})});
+  imgs.forEach(function(i){if(i.loading==='lazy'){i.loading='eager'}});
+  var down=function(){show(other())},up=function(){show(cur)};
+  v.addEventListener('pointerdown',down);v.addEventListener('pointerup',up);v.addEventListener('pointerleave',up);v.addEventListener('pointercancel',up);
+  v.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();down()}});
+  v.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){up()}});
+  v.addEventListener('contextmenu',function(e){e.preventDefault()});
+});
+</script></body></html>

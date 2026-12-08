@@ -68,6 +68,7 @@ summary{cursor:pointer;font-weight:600;font-size:clamp(18px,1.2vw + 10px,21px);m
 .g2{display:grid;gap:14px;grid-template-columns:1fr;margin-top:10px}
 @media(min-width:760px){.g2{grid-template-columns:1fr 1fr}}
 .g2 figure{margin:0}.g2 img{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
+.rr img{max-height:520px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}.rr figcaption{text-align:center}.angs{align-items:start}
 .g2 figcaption{font-size:16px;color:#4A453D;margin-top:6px}
 footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 </style></head><body><main>
@@ -100,13 +101,27 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <section class="k-sec"><p class="eyebrow">Your block</p>
 <h2 class="k-h2">Today, and <em>with your building on it.</em></h2>
 <p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
-<article class="ang" data-ang>
+<div class="angs">
+<article class="ang" data-ang><h3><span class="n">1</span>From the beach side</h3>
 <div class="view" style="aspect-ratio:16/9" tabindex="0" role="button" aria-label="Press and hold to compare">
 <img class="on" data-k="e" src="img/block-today.jpg" alt="The empty block today, from the beach side, a real drone photo">
-<img data-k="o" src="img/block-with-building.jpg" alt="The same view with your beach render building placed on the block" loading="lazy">
+<img data-k="o" src="img/block-with-building.jpg" alt="The same view with your beach render building placed on the block, with the sand path to the beach" loading="lazy">
 <span class="lab">The block today</span><span class="hold">Hold to compare</span></div>
 <div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">The block today</button><button class="tab" data-k="o" aria-pressed="false">With your building</button></div>
-<p class="say">Same view, same neighbours. The building follows <b>your beach render</b>: open roof frames, glass balconies, pool.</p></article>
+<p class="say">Real drone photo, same houses beside it. The building follows <b>your beach render</b> and the sand path runs from its gate down to the beach.</p></article>
+<article class="ang" data-ang><h3><span class="n">2</span>From the street</h3>
+<div class="view" style="aspect-ratio:1573/1500" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="e" src="img/street-empty.jpg" alt="Your street render with the building taken out, the empty block" loading="lazy">
+<img data-k="o" src="img/street-render.jpg" alt="Your street render" loading="lazy">
+<span class="lab">Empty block (our edit)</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">Empty block (our edit)</button><button class="tab" data-k="o" aria-pressed="false">Your street render</button></div>
+<p class="say">This is <b>your street render</b> with the building taken out (our edit), so you can see the same view empty.</p></article>
+</div>
+<p class="hint" style="margin-top:18px">Your original renders, tap to see big:</p>
+<div class="g2 rr">
+<figure><a href="img/r-beach.jpg" target="_blank" rel="noopener"><img src="img/r-beach.jpg" alt="Your beach render" loading="lazy"></a><figcaption>Your beach render</figcaption></figure>
+<figure><a href="img/r-street.jpg" target="_blank" rel="noopener"><img src="img/r-street.jpg" alt="Your street render" loading="lazy"></a><figcaption>Your street render</figcaption></figure>
+</div>
 </section>
 <section class="k-sec"><p class="eyebrow">See it from every side</p>
 <h2 class="k-h2">Your render, the drawing, <em>our picture.</em></h2>
@@ -174,7 +189,7 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <figure><a href="img/clash1-roofplan.jpg" target="_blank" rel="noopener"><img src="img/clash1-roofplan.jpg" alt="Roof plan, sheet 108" loading="lazy"></a><figcaption>Roof plan (sheet 108). It writes "OPEN" on both frames</figcaption></figure>
 <figure><a href="img/d-roofterrace-107.jpg" target="_blank" rel="noopener"><img src="img/d-roofterrace-107.jpg" alt="Roof terrace plan, sheet 107" loading="lazy"></a><figcaption>Roof terrace plan (sheet 107)</figcaption></figure>
 </div></details>
-<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="v5/">Previous version of this page</a>. <a href="v3/">Earlier version of this page</a></p></section>
+<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="v6/">Previous version of this page</a>. <a href="v3/">Earlier version of this page</a></p></section>
 <footer>Aurian Haus · 111 Hedges Avenue · for checking, not finished</footer></main>
 <script>
 document.querySelectorAll('[data-ang]').forEach(function(a){
