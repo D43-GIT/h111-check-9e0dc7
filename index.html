@@ -97,6 +97,17 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <p class="why">Why we ask: on 86 Hedges, things came back as wrong after sign off. Once you pick, we lock it in.</p>
 </section>
 
+<section class="k-sec"><p class="eyebrow">Your block</p>
+<h2 class="k-h2">Today, and <em>with your building on it.</em></h2>
+<p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
+<article class="ang" data-ang>
+<div class="view" style="aspect-ratio:16/9" tabindex="0" role="button" aria-label="Press and hold to compare">
+<img class="on" data-k="e" src="img/block-today.jpg" alt="The empty block today, from the beach side, a real drone photo">
+<img data-k="o" src="img/block-with-building.jpg" alt="The same view with your beach render building placed on the block" loading="lazy">
+<span class="lab">The block today</span><span class="hold">Hold to compare</span></div>
+<div class="tabs" style="--n:2"><button class="tab" data-k="e" aria-pressed="true">The block today</button><button class="tab" data-k="o" aria-pressed="false">With your building</button></div>
+<p class="say">Same view, same neighbours. The building follows <b>your beach render</b>: open roof frames, glass balconies, pool.</p></article>
+</section>
 <section class="k-sec"><p class="eyebrow">See it from every side</p>
 <h2 class="k-h2">Your render, the drawing, <em>our picture.</em></h2>
 <p class="hint">Tap the buttons to switch. Press and hold the picture to compare.</p>
@@ -163,12 +174,12 @@ footer{margin-top:70px;color:#4A453D;font-size:15px;text-align:center}
 <figure><a href="img/clash1-roofplan.jpg" target="_blank" rel="noopener"><img src="img/clash1-roofplan.jpg" alt="Roof plan, sheet 108" loading="lazy"></a><figcaption>Roof plan (sheet 108). It writes "OPEN" on both frames</figcaption></figure>
 <figure><a href="img/d-roofterrace-107.jpg" target="_blank" rel="noopener"><img src="img/d-roofterrace-107.jpg" alt="Roof terrace plan, sheet 107" loading="lazy"></a><figcaption>Roof terrace plan (sheet 107)</figcaption></figure>
 </div></details>
-<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="v3/">Earlier version of this page</a></p></section>
+<p class="hint" style="margin-top:18px">Our pictures are working pictures, not finished. <a href="v5/">Previous version of this page</a>. <a href="v3/">Earlier version of this page</a></p></section>
 <footer>Aurian Haus · 111 Hedges Avenue · for checking, not finished</footer></main>
 <script>
 document.querySelectorAll('[data-ang]').forEach(function(a){
   var v=a.querySelector('.view'),imgs=v.querySelectorAll('img'),lab=v.querySelector('.lab'),tabs=a.querySelectorAll('.tab');
-  var names={r:'Your render',d:'Drawing',o:'Our picture'},cur=imgs[0].dataset.k;
+  var names={};tabs.forEach(function(t){names[t.dataset.k]=t.textContent});var cur=imgs[0].dataset.k;
   function show(k){imgs.forEach(function(i){i.classList.toggle('on',i.dataset.k===k)});lab.textContent=names[k];
     var im=v.querySelector('img[data-k="'+k+'"]');if(im&&im.loading==='lazy'){im.loading='eager'}}
   function other(){return cur==='o'?imgs[0].dataset.k:'o'}
